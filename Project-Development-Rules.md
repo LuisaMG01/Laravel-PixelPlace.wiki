@@ -1,0 +1,23 @@
+## Programming Rules in the Laravel Project
+
+### Naming Conventions
+- The name of any class should be in PascalCase.
+- Variable and function names should be in camelCase.
+- Descriptive names should be used for variables and functions/methods.
+- All code must be written in English.
+
+### Routes
+- Use string based reference for communication of routes with controllers.
+- Every route must be associated with a controller.
+- Routes should not contain additional logic.
+
+### Controllers
+- Methods in controllers should be directly associated with the controller, not with another entity in the application.
+- Controller methods should only receive the request, request information from models if necessary, and return a view.
+- Additional logic should not be included in controller methods.
+
+### Views
+- All views must be developed in Blade.
+- All views must inherit from the template `layouts/app.blade.php`.
+- Reusable HTML components should be located in the `partials` folder.
+
