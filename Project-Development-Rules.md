@@ -15,11 +15,13 @@
 - Methods in controllers should be directly associated with the controller, not with another entity in the application.
 - Controller methods should only receive the request, request information from models if necessary, and return a view.
 - Additional logic should not be included in controller methods.
+- All data sent to a view must be passed as an associative array.
 
 ### Views
 - All views must be developed in Blade.
 - All views must inherit from the template `layouts/app.blade.php`.
 - Reusable HTML components should be located in the `partials` folder.
+- All objects received in views must have their attributes accessed through their corresponding getters and setters.
 
 ### Models
 - All models must have a comment explaining all the attributes it contains.
