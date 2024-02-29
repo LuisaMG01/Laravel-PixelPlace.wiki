@@ -31,6 +31,7 @@
 - All models must have a comment explaining all the attributes it contains.
 - Implement getters and setters for all model attributes.
 - Instead of using Laravel's mutators and accessors for accessing and modifying model attributes, traditional getter and setter methods should be implemented.
+- All database queries must be performed using Eloquent ORM.
 
 ### Documentation Practices
 - Use PHPDoc comments to document functions, methods, classes, and other elements of the codebase.
