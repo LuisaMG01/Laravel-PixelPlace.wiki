@@ -6,6 +6,9 @@
 - Descriptive names should be used for variables and functions/methods.
 - All code must be written in English.
 
+### Method and Function Rules
+- All methods and functions must explicitly indicate the return data type.
+
 ### Routes
 - Use string based reference for communication of routes with controllers.
 - Every route must be associated with a controller.
@@ -27,3 +30,9 @@
 - All models must have a comment explaining all the attributes it contains.
 - Implement getters and setters for all model attributes.
 - Instead of using Laravel's mutators and accessors for accessing and modifying model attributes, traditional getter and setter methods should be implemented.
+
+### Documentation Practices
+- Use PHPDoc comments to document functions, methods, classes, and other elements of the codebase.
+- Follow the PHPDoc format for documenting parameters, return values, exceptions, etc.
+- Ensure that PHPDoc comments are clear, descriptive, and kept up-to-date as the code evolves.
+
