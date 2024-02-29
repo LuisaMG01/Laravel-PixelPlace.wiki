@@ -21,3 +21,6 @@
 - All views must inherit from the template `layouts/app.blade.php`.
 - Reusable HTML components should be located in the `partials` folder.
 
+### Models
+- All models must have a comment explaining all the attributes it contains.
+- Implement getters and setters for all model attributes.
