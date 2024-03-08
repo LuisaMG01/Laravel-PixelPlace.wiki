@@ -27,6 +27,14 @@
   - **Update**: `update` - Method to process the edit form and update the data in the database.
   - **Destroy**: `destroy` - Method to delete a specific resource from the database.
 
+### Form Requests
+- All form validation logic must be encapsulated in Form Request classes located in the `app/Http/Requests` directory.
+- Each Form Request class should be named according to the following convention: `ActionEntityRequest`, where:
+  - `Action` represents the action being performed (e.g., `Create`, `Update`, `Delete`).
+  - `Entity` represents the entity or resource being validated (e.g., `Post`, `User`).
+  - For example, for a form used to create a post, the corresponding Form Request class should be named `CreatePostRequest`.
+- Each Form Request class should contain only the validation rules and logic specific to its corresponding action.
+
 ### Views
 - All views must be developed in Blade.
 - All views must inherit from the template `layouts/app.blade.php`.
