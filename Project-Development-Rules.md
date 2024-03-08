@@ -19,6 +19,13 @@
 - Controller methods should only receive the request, request information from models if necessary, and return a view.
 - Additional logic should not be included in controller methods.
 - All data sent to a view must be passed as an associative array called `$viewData`.
+- CRUD methods in controllers must follow the naming convention:
+  - **Create**: `create` - Method to display the creation form.
+  - **Store**: `store` - Method to process the creation form and save the data to the database.
+  - **Show**: `show` - Method to display a specific resource.
+  - **Edit**: `edit` - Method to display the edit form of a resource.
+  - **Update**: `update` - Method to process the edit form and update the data in the database.
+  - **Destroy**: `destroy` - Method to delete a specific resource from the database.
 
 ### Views
 - All views must be developed in Blade.
