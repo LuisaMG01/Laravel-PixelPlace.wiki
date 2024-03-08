@@ -27,6 +27,13 @@
   - **Update**: `update` - Method to process the edit form and update the data in the database.
   - **Destroy**: `destroy` - Method to delete a specific resource from the database.
 
+### Utils Folder
+- Functionalities not directly associated with a controller's responsibility should be placed in the `app/Utils` folder.
+- Each functionality should be implemented as an independent class in a separate file.
+- Classes in the `Utils` folder should be highly cohesive and have a single responsibility.
+- Use descriptive file and class names that clearly reflect the purpose of the functionality.
+- Document each class and method using PHPDoc comments to explain its purpose and usage.
+
 ### Form Requests
 - All form validation logic must be encapsulated in Form Request classes located in the `app/Http/Requests` directory.
 - Each Form Request class should be named according to the following convention: `ActionEntityRequest`, where:
