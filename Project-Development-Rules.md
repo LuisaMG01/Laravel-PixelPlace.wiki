@@ -56,7 +56,8 @@
 - All database queries must be performed using Eloquent ORM.
 
 ### Documentation Practices
-- Use PHPDoc comments to document functions, methods, classes, and other elements of the codebase.
+- Use PHPDoc comments to document functions, methods, classes, and other elements of the codebase within the `app/Utils` folder.
 - Follow the PHPDoc format for documenting parameters, return values, exceptions, etc.
 - Ensure that PHPDoc comments are clear, descriptive, and kept up-to-date as the code evolves.
+
 
