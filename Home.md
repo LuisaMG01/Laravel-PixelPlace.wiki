@@ -12,6 +12,6 @@ At PixelPlace, we don't just sell gamer products, we build a community! Take par
 ### Sections Links
 - [Delivery](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Delivery)
 - [Style Guide](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Style-Guide)
-- [Programming Rules](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Project-Development-Rules)
+- [Project Development Rules](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Project-Development-Rules)
 - [Interesting Functionalities](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Interesting-Functionalities)
 - [Images of the Application](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Images-of-the-Application)
