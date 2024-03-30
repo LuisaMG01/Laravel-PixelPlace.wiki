@@ -6,8 +6,8 @@
 - Descriptive names should be used for variables and functions/methods.
 - All code must be written in English.
 
-### Method and Function Rules
-- All methods and functions must explicitly indicate the return data type.
+### Function Rules
+- All methods and functions must explicitly indicate the return data type and parameters data types.
 
 ### Routes
 - Use string based reference for communication of routes with controllers.
@@ -26,6 +26,7 @@
   - **Edit**: `edit` - Method to display the edit form of a resource.
   - **Update**: `update` - Method to process the edit form and update the data in the database.
   - **Destroy**: `destroy` - Method to delete a specific resource from the database.
+- The names of te controllers must be un plural.
 
 ### Utils Folder
 - Functionalities not directly associated with a controller's responsibility should be placed in the `app/Utils` folder.
@@ -44,15 +45,16 @@
 
 ### Views
 - All views must be developed in Blade.
-- All views must inherit from the template `layouts/app.blade.php`.
+- All the user views must inherit from the template `layouts/app.blade.php`.
 - Reusable HTML components should be located in the `partials` folder.
 - All objects received in views must have their attributes accessed through their corresponding getters and setters.
-- All styling in the views must be implemented using Bootstrap.
+- All styling in the views must be implemented using Tailwind.
+- Style sheets and Javascript files must be in their corresponding folfer in public , and import in layouts/app.blade.php.
 
 ### Laravel Localization Rule
 - Store all static text displayed in views in language files (`lang`) instead of hardcoding them in controllers or views. These files are located in the `resources/lang/en/messages.php` in case of English Language or `resources/lang/es/messages.php` directory.
 - Ensure language keys are descriptive and meaningful, reflecting the purpose or content of the text they represent. This facilitates easy identification and management of language strings.
-- In blade templates, reference language keys using the `__()` helper function or `@lang` directive instead of plain text. This allows for centralized management of translations and simplifies the localization process.
+- In blade templates, reference language keys using the `__()` helper function instead of plain text. This allows for centralized management of translations and simplifies the localization process.
 
 ### Models
 - All models must have a comment explaining all the attributes it contains.
