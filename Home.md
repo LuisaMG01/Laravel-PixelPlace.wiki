@@ -1,7 +1,7 @@
 # Welcome to PixelPlace repository !
 
 ### About the project
-Garden of Eden is an online store where you can buy plants.
+At PixelPlace, we don't just sell gamer products, we build a community! Take part in thrilling challenges and showcase your skills. Ready for the challenge? Complete our challenges and secure a discount on your next purchase!
 
 ### Project developed by :
 - Sebastian Restrepo Ortiz
