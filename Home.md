@@ -1,4 +1,4 @@
-# Welcome to PixelPlace repository !
+# Welcome to PixelPlace repository!
 
 ### About the project
 At PixelPlace, we don't just sell gamer products, we build a community! Take part in thrilling challenges and showcase your skills. Ready for the challenge? Complete our challenges and secure a discount on your next purchase!
