@@ -42,3 +42,5 @@ These functionalities are implemented among a lot of files, here are some of the
 app/Models/ChallengeUser.php
 ![image](https://github.com/LuisaMG01/Laravel-PixelPlace/assets/101935784/d2abaf79-0125-4934-9a43-b73ed0fde00d)
 
+app/Http/Controllers/ChallengesController.php
+![image](https://github.com/LuisaMG01/Laravel-PixelPlace/assets/101935784/f4818db6-53ed-4e96-b636-9b5d126c619b)
