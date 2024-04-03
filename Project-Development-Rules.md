@@ -55,6 +55,7 @@
 - Store all static text displayed in views in language files (`lang`) instead of hardcoding them in controllers or views. These files are located in the `resources/lang/en/messages.php` in case of English Language or `resources/lang/es/messages.php` directory.
 - Ensure language keys are descriptive and meaningful, reflecting the purpose or content of the text they represent. This facilitates easy identification and management of language strings.
 - In blade templates, reference language keys using the `__()` helper function instead of plain text. This allows for centralized management of translations and simplifies the localization process.
+- All lang keys must be with this format : `description_entity_view`. For example, `welcome_product_index`.
 
 ### Models
 - All models must have a comment explaining all the attributes it contains.
