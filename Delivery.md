@@ -19,9 +19,9 @@ Staff responsible for managing inventory, creating new products, establishing ch
 ## Proposal Benefits:
 ### 1. Interactive experience
 Users will have the opportunity to participate in challenges that will provide them with additional benefits, such as discounts on future purchases, increasing their engagement and loyalty to the platform.
-### Wide product selection
+### 2. Wide product selection
 The platform will offer a wide range of gaming technology products, ensuring that users find everything they need in one place.
-### 2. Efficient management
+### 3. Efficient management
 Administrators will have powerful tools to manage inventory, create new products, and establish challenges efficiently, ensuring the proper functioning of the platform and an optimal experience for users.
 # UML Diagram
 ![image](https://github.com/LuisaMG01/Laravel-PixelPlace/assets/102838138/7cfc300b-8ad2-4123-8142-40aa5a42976a)
