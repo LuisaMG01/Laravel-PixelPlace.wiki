@@ -1,3 +1,7 @@
+# Logo
+![image](https://github.com/LuisaMG01/Laravel-PixelPlace/assets/102838138/651b3829-3c1e-4f9e-8001-ae34adfb946e)
+
+
 # Verbal Model
 Welcome to Pixel Place, your ultimate destination for everything gaming-related! On our platform, the shopping experience transforms into an exciting adventure where every click is an opportunity to win.
 
