@@ -13,7 +13,7 @@ The project focuses on developing an e-commerce platform called Pixel Place, spe
 ## Stakeholders:
 ### Users 
 Customers interested in gaming technology products who will use the platform to explore, purchase, and participate in challenges.
-###Administrators
+### Administrators
 Staff responsible for managing inventory, creating new products, establishing challenges, and maintaining the proper functioning of the platform.
 
 ## Proposal Benefits:
