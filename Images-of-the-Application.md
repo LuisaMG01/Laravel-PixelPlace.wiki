@@ -7,3 +7,5 @@
 # Top 5 products
 ![image](https://github.com/LuisaMG01/Laravel-PixelPlace/assets/102838138/c5c8d2ec-3841-4861-8c4e-bca77f4bec8b)
 
+# Admin Panel
+![image](https://github.com/LuisaMG01/Laravel-PixelPlace/assets/102838138/1529c206-7ebf-4ab3-9865-11355bf6a5d2)
