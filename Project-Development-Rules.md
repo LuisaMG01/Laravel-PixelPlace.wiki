@@ -26,7 +26,7 @@
   - **Edit**: `edit` - Method to display the edit form of a resource.
   - **Update**: `update` - Method to process the edit form and update the data in the database.
   - **Destroy**: `destroy` - Method to delete a specific resource from the database.
-- The names of te controllers must be un plural.
+- The names of the controllers must be in plural.
 
 ### Utils Folder
 - Functionalities not directly associated with a controller's responsibility should be placed in the `app/Utils` folder.
