@@ -26,3 +26,5 @@ Administrators will have powerful tools to manage inventory, create new products
 # UML Diagram
 ![image](https://github.com/LuisaMG01/Laravel-PixelPlace/assets/102838138/7cfc300b-8ad2-4123-8142-40aa5a42976a)
 
+# Architecture Diagram
+![image](https://github.com/LuisaMG01/Laravel-PixelPlace/assets/102838138/61a4ee0f-81c2-4575-9974-b7f8ceea795b)
