@@ -1,5 +1,8 @@
 ## Class Diagram Updated
 
+<div align = "center">
+<img src = "https://i.imgur.com/fS0MpWV.png"/> 
+</div>
 
 ## SOA Architecture  of the Project
 
