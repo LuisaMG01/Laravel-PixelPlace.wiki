@@ -10,7 +10,8 @@ At PixelPlace, we don't just sell gamer products, we build a community! Take par
 - Miguel Angel Hoyos Velasquez
 
 ### Sections Links
-- [Delivery 1](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Delivery)
+- [Delivery 1](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Delivery-1)
+- [Delivery 2](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Delivery-2)
 - [Style Guide](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Style-Guide)
 - [Project Development Rules](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Project-Development-Rules)
 - [Interesting Functionalities](https://github.com/LuisaMG01/Laravel-PixelPlace/wiki/Interesting-Functionalities)
