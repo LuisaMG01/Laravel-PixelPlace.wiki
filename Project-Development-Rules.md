@@ -68,4 +68,17 @@
 - Follow the PHPDoc format for documenting parameters, return values, exceptions, etc.
 - Ensure that PHPDoc comments are clear, descriptive, and kept up-to-date as the code evolves.
 
+### API Rules
 
+- All controllers created for the API must be located in the `App\Http\Controllers\Api` directory.
+- The name of each API controller should follow the convention: `EntityApiController`, where `Entity` represents the resource provided by the API. For example, a controller managing products should be named `ProductApiController`.
+- Methods in API controllers should only return JSON responses.
+- Use the following syntax to return a JSON response from a method:
+
+  ```php
+  return response()->json($data, 200);
+
+- All routes for the API should be defined in the routes/api.php file. Follow the existing route rules as specified in the Routes section of this documentation.
+- If the Api need a Resource, this one should be located in the `App\Http\Resources` directory.
+- The name of each resource should follow the convention: `EntityCollection`, where Entity represents the resource being transformed. For example, a resource for products should be named `ProductResource`.
+- Each resource class should define a `toArray` method to specify how the resource should be transformed.
