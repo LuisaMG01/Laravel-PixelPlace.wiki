@@ -20,9 +20,14 @@
 <img src = "https://i.imgur.com/fS0MpWV.png"/> 
 </div>
 
-## SOA Architecture  of the Project
+## SOA of the Project
 
 <div align = "center">
 <img src = "https://i.imgur.com/A9N3VDV.png"/> 
 </div>
 
+## SOA specified of the Project
+
+<div align = "center">
+<img src = "https://i.imgur.com/QsvAQzQ.png"/> 
+</div>
