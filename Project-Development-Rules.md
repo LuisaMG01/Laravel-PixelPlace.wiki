@@ -82,3 +82,9 @@
 - If the Api need a Resource, this one should be located in the `App\Http\Resources` directory.
 - The name of each resource should follow the convention: `EntityCollection`, where Entity represents the resource being transformed. For example, a resource for products should be named `ProductResource`.
 - Each resource class should define a `toArray` method to specify how the resource should be transformed.
+
+### Consuming External APIs
+
+- When consuming external APIs, use the Guzzle HTTP client (`GuzzleHttp\Client`) to make HTTP requests.
+- Encapsulate API calls in service classes located in the `App\Services` directory. This helps maintain a clear separation of concerns and keeps your controllers clean.
+- Each service class should be named according to the following convention: `EntityService`, where `Entity` represents the resource being accessed via the external API. For example, a service class for consuming a weather API should be named `WeatherService`.
